@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and Run Bank",
+            "type": "shell",
+            "command": "javac --release 8 -d out src/enums/*.java src/exceptions/*.java src/security/*.java src/utils/*.java src/model/*.java src/services/*.java src/main/*.java ; java -cp out main.FinancialSystem",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": ["$javac"]
+        }
+    ]
+}
